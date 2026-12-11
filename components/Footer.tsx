@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Logo from "./Logo";
+import Logo, { GujaratiLogo } from "./Logo";
 import { business, fullAddress, nav, telHref } from "@/data/business";
 import { FacebookIcon } from "./Icons";
 
@@ -8,8 +8,10 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div>
-          <Logo light />
-          <p className="footer__gu" lang="gu">{business.nameGu}</p>
+          <Logo variant="footer" />
+          <div className="footer__gu">
+            <GujaratiLogo />
+          </div>
           <p className="footer__tag">Fresh farsan, sweet moments.</p>
         </div>
         <address className="footer__nap">

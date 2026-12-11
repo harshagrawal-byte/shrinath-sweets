@@ -135,12 +135,18 @@ img, svg { max-width: 100%; }
 }
 
 /* ---------- Logo ---------- */
-.logo { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; }
+.logo { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.logo__img { display: block; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18); }
 .logo__text { display: flex; flex-direction: column; line-height: 1; }
 .logo__name { font-family: var(--head); font-weight: 900; font-size: 1.5rem; color: var(--maroon); }
 .logo__sub { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 0.25rem; }
-.logo--light .logo__name { color: #fff; }
-.logo--light .logo__sub { color: #f1d9b5; }
+.logo--footer .logo__name { color: #fff; font-size: 1.75rem; }
+.logo--footer .logo__sub { color: #f1d9b5; }
+@media (max-width: 420px) {
+  .logo--header .logo__img { width: 98px; height: auto; }
+  .logo--header .logo__name { font-size: 1.3rem; }
+  .logo--header .logo__sub { font-size: 0.64rem; letter-spacing: 0.1em; }
+}
 
 /* ---------- Hero ---------- */
 .hero { padding: clamp(2.5rem, 7vw, 5rem) 0; overflow: hidden; }
@@ -261,8 +267,10 @@ img, svg { max-width: 100%; }
 /* ---------- Footer ---------- */
 .footer { background: var(--maroon-deep); color: #f1d9b5; padding: 3.5rem 0 1.5rem; margin-top: 0; }
 .footer a { color: #fff; }
-.footer__grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-.footer__gu { margin: 0.75rem 0 0.25rem; font-weight: 600; color: var(--marigold); }
+.footer__grid { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { .footer__grid { grid-template-columns: 1.6fr 1.1fr 0.6fr 0.6fr; } }
+.footer__gu { margin: 1rem 0 0.5rem; }
 .footer__tag { font-family: var(--head); font-style: italic; }
 .footer__nap { font-style: normal; display: flex; flex-direction: column; gap: 0.35rem; }
 .footer__nap strong { color: #fff; }
