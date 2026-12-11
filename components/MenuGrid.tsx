@@ -17,7 +17,10 @@ export default function MenuGrid() {
           </button>
         ))}
       </div>
-      <div className="grid grid--menu" aria-live="polite">
+      <p className="sr-only" role="status">
+        Showing {items.length} {active === "All" ? "items" : `${active} items`}
+      </p>
+      <div className="grid grid--menu">
         {items.map((item) => (
           <MenuCard key={item.name} item={item} />
         ))}

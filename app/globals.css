@@ -10,7 +10,7 @@
   --ink: #2b1a12;
   --muted: #6e5a4c;
   --line: #ead9bb;
-  --wa: #1f8f4e;
+  --wa: #1a7a43; /* brief's #1F8F4E darkened slightly so white text passes WCAG AA */
   --radius: 18px;
   --shadow: 0 6px 24px rgba(86, 21, 32, 0.08), 0 1px 3px rgba(86, 21, 32, 0.06);
   --head: var(--font-head), Georgia, serif;
@@ -73,6 +73,10 @@ img, svg { max-width: 100%; }
 .lead { font-size: 1.2rem; color: var(--muted); max-width: 60ch; }
 .gu-sub { font-size: 1.35rem; font-weight: 600; color: var(--saffron-text); margin: -0.2rem 0 1rem; }
 
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
 .skip {
   position: absolute; left: -999px; top: 0; z-index: 100;
   background: var(--maroon); color: #fff; padding: 0.75rem 1rem;
@@ -93,7 +97,7 @@ img, svg { max-width: 100%; }
 .btn--primary { background: var(--maroon); color: #fff; }
 .btn--primary:hover { background: var(--maroon-deep); }
 .btn--wa { background: var(--wa); color: #fff; }
-.btn--wa:hover { background: #17733e; }
+.btn--wa:hover { background: #146235; }
 .btn--ghost { background: transparent; color: var(--maroon); border-color: var(--maroon); }
 .btn--ghost:hover { background: var(--maroon); color: #fff; }
 .btn--sm { min-height: 44px; padding: 0.5rem 1.1rem; font-size: 0.95rem; }

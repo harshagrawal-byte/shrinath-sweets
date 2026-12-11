@@ -45,7 +45,8 @@ function businessSchema() {
       "Farsan, namkeen and sweet shop in Govindnagar, Dahod, serving fresh kachori, samosa, bhajiya, jalebi, sev, chiwda and mithai, with catering for events.",
     url,
     telephone: business.phoneSchema,
-    image: `${url}/opengraph-image`,
+    image: `${url}/images/logo-shrinath-english.jpg`,
+    logo: `${url}/images/logo-shrinath-english.jpg`,
     servesCuisine: ["Gujarati", "Indian Sweets", "Farsan", "Namkeen"],
     address: {
       "@type": "PostalAddress",

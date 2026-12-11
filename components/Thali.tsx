@@ -35,10 +35,10 @@ export default function Thali() {
       {/* kachori */}
       <g>
         <ellipse cx="140" cy="150" rx="52" ry="44" fill="url(#kach)" />
-        <path d="M108 150c14-14 50-16 66 0" stroke="#9C5A17" strokeWidth="4" fill="none" strokeLinecap="round" />
-        <circle cx="128" cy="134" r="3" fill="#9C5A17" />
-        <circle cx="154" cy="128" r="3" fill="#9C5A17" />
-        <circle cx="142" cy="168" r="3" fill="#9C5A17" />
+        {/* crimped rim and a crack in the crust */}
+        <ellipse cx="140" cy="150" rx="44" ry="36" fill="none" stroke="#9C5A17" strokeWidth="3" strokeDasharray="5 6" opacity=".7" />
+        <path d="M126 142l10 8-6 10 12 6" stroke="#9C5A17" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" opacity=".55" />
+        <ellipse cx="124" cy="132" rx="14" ry="7" fill="#FBE3A0" opacity=".45" />
       </g>
 
       {/* samosas */}

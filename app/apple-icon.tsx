@@ -1,21 +1,18 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 
 export const size = { width: 180, height: 180 };
 export const contentType = "image/png";
 
-export default function AppleIcon() {
+export default async function AppleIcon() {
+  const logo = await readFile(join(process.cwd(), "public/images/logo-shrinath-english.jpg"));
+  const logoSrc = `data:image/jpeg;base64,${logo.toString("base64")}`;
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", background: "#7A1F2B" }}>
-        <div
-          style={{
-            width: 150, height: 150, borderRadius: 75, border: "6px dashed #F4B81C",
-            display: "flex", alignItems: "center", justifyContent: "center",
-            color: "#F4B81C", fontSize: 96, fontWeight: 700, fontFamily: "serif",
-          }}
-        >
-          S
-        </div>
+      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", background: "#000" }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={logoSrc} width={170} height={76} alt="" />
       </div>
     ),
     size

@@ -32,6 +32,7 @@ export function GujaratiLogo() {
   const width = Math.round((height * logoGujarati.width) / logoGujarati.height);
   return (
     <Image
+      lang="gu"
       src={logoGujarati.src}
       alt="શ્રીનાથ સ્વીટ્સ એન્ડ ફરસાણ"
       width={width}

@@ -17,6 +17,12 @@ npm run build
 
 Search the code for `⚠️ TO CONFIRM` to find every placeholder that still needs the owner's input.
 
-## Domain
-Set the env var `NEXT_PUBLIC_SITE_URL=https://www.yourdomain.in` in Vercel (Settings → Environment Variables) and redeploy.
-Without it, the site uses Vercel's production URL for canonicals, sitemap and structured data.
+## Live site
+https://shrinathfarsan.vercel.app (Vercel project `shrinath-website`).
+
+The main address is set in `data/business.ts` (`PRODUCTION_URL`) and is used for canonicals, the sitemap and structured data.
+If the site moves to a custom domain, change it there and redeploy.
+
+## Logos
+Owner's logos: originals in `app/Assets`, web copies in `public/images/logo-shrinath-*.jpg`.
+They are also used for the WhatsApp/social share image (`app/opengraph-image.tsx`) and the phone home-screen icon (`app/apple-icon.tsx`).
