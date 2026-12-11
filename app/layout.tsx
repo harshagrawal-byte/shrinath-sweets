@@ -1,5 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Hind_Vadodara } from "next/font/google";
+// Fonts are self-hosted from npm (@fontsource) so builds never depend on downloading from Google Fonts.
+// Each file only declares @font-face rules; browsers download just the scripts (Latin/Gujarati) a page uses.
+import "@fontsource/fraunces/500.css";
+import "@fontsource/fraunces/700.css";
+import "@fontsource/fraunces/900.css";
+import "@fontsource/hind-vadodara/400.css";
+import "@fontsource/hind-vadodara/500.css";
+import "@fontsource/hind-vadodara/600.css";
+import "@fontsource/hind-vadodara/700.css";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,9 +15,6 @@ import MobileBar from "@/components/MobileBar";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import { business } from "@/data/business";
-
-const fraunces = Fraunces({ subsets: ["latin"], weight: ["500", "700", "900"], display: "swap", variable: "--font-head" });
-const hind = Hind_Vadodara({ subsets: ["latin", "gujarati"], weight: ["400", "500", "600", "700"], display: "swap", variable: "--font-body" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
@@ -70,7 +75,7 @@ function businessSchema() {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${hind.variable}`}>
+    <html lang="en">
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <Header />
