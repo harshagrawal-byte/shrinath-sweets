@@ -38,15 +38,13 @@ export const business = {
   },
   // ⚠️ TO CONFIRM: fill after confirming, e.g. [{ days: "Mo-Su", label: "Every day", opens: "07:00", closes: "21:00" }]
   hours: null as Hours[] | null,
-  // ⚠️ TO CONFIRM: exact map pin, e.g. { lat: 22.83, lng: 74.25 }
-  geo: null as { lat: number; lng: number } | null,
+  // Shop location, from the owner's Google Maps link (https://maps.app.goo.gl/uXGKTH5VJGJyregP9)
+  geo: { lat: 22.8440456, lng: 74.2494507 } as { lat: number; lng: number } | null,
   facebook: "https://www.facebook.com/Shrinathsweetandfarsan/",
   justdial:
     "https://www.justdial.com/Dahod/Shrinath-Farsan-Near-Railway-Crossing-Govindnagar/9999P2673-2673-130914132535-S3Y4_BZDET",
-  directionsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Shrinath+Farsan+Near+Railway+Crossing+Govindnagar+Dahod",
-  mapEmbedUrl:
-    "https://www.google.com/maps?q=Shrinath+Farsan+Near+Railway+Crossing+Govindnagar+Dahod+389151&output=embed",
+  directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=22.8440456,74.2494507",
+  mapEmbedUrl: "https://www.google.com/maps?q=22.8440456,74.2494507&z=18&output=embed",
   siteUrl,
 };
 
